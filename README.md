@@ -33,7 +33,7 @@ week9Assignment/
 ## Run
 Run everything from this folder (`week9Assignment/`).
 
-**Local (CPU)** — venv at `~/.venvs/ml-week9` 
+**Local (CPU)** - venv at `~/.venvs/ml-week9` 
 ```bash
 pip install -r requirements.txt
 jupyter notebook experiments.ipynb   # or: python gpt.py
