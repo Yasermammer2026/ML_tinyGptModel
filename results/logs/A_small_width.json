@@ -1,0 +1,148 @@
+{
+  "name": "A_small_width",
+  "config": {
+    "batch_size": 64,
+    "block_size": 256,
+    "max_iters": 5000,
+    "eval_interval": 250,
+    "learning_rate": 0.0003,
+    "eval_iters": 200,
+    "n_embd": 128,
+    "n_head": 4,
+    "n_layer": 4,
+    "dropout": 0.2,
+    "attn_bias": false,
+    "use_residual": true,
+    "seed": 1337
+  },
+  "n_params": 835113,
+  "history": [
+    {
+      "step": 0,
+      "train": 3.7502825260162354,
+      "val": 3.7507567405700684,
+      "time_s": 11.3
+    },
+    {
+      "step": 250,
+      "train": 0.7539721131324768,
+      "val": 0.7615797519683838,
+      "time_s": 42.6
+    },
+    {
+      "step": 500,
+      "train": 0.3630868196487427,
+      "val": 0.3656522035598755,
+      "time_s": 74.2
+    },
+    {
+      "step": 750,
+      "train": 0.3466024398803711,
+      "val": 0.34924033284187317,
+      "time_s": 106.6
+    },
+    {
+      "step": 1000,
+      "train": 0.3396567106246948,
+      "val": 0.3424897789955139,
+      "time_s": 139.8
+    },
+    {
+      "step": 1250,
+      "train": 0.3371938467025757,
+      "val": 0.3415732681751251,
+      "time_s": 172.7
+    },
+    {
+      "step": 1500,
+      "train": 0.3331725299358368,
+      "val": 0.336747407913208,
+      "time_s": 205.8
+    },
+    {
+      "step": 1750,
+      "train": 0.3328067362308502,
+      "val": 0.33571088314056396,
+      "time_s": 238.7
+    },
+    {
+      "step": 2000,
+      "train": 0.33246028423309326,
+      "val": 0.33712059259414673,
+      "time_s": 271.6
+    },
+    {
+      "step": 2250,
+      "train": 0.3304498791694641,
+      "val": 0.3348981440067291,
+      "time_s": 304.4
+    },
+    {
+      "step": 2500,
+      "train": 0.3304428160190582,
+      "val": 0.335176020860672,
+      "time_s": 337.3
+    },
+    {
+      "step": 2750,
+      "train": 0.3294585049152374,
+      "val": 0.3344784080982208,
+      "time_s": 370.1
+    },
+    {
+      "step": 3000,
+      "train": 0.3293495178222656,
+      "val": 0.334432452917099,
+      "time_s": 402.9
+    },
+    {
+      "step": 3250,
+      "train": 0.3286212682723999,
+      "val": 0.3354185223579407,
+      "time_s": 435.8
+    },
+    {
+      "step": 3500,
+      "train": 0.32796603441238403,
+      "val": 0.333262175321579,
+      "time_s": 468.7
+    },
+    {
+      "step": 3750,
+      "train": 0.32909736037254333,
+      "val": 0.33470067381858826,
+      "time_s": 501.5
+    },
+    {
+      "step": 4000,
+      "train": 0.32808294892311096,
+      "val": 0.333943247795105,
+      "time_s": 534.2
+    },
+    {
+      "step": 4250,
+      "train": 0.32772594690322876,
+      "val": 0.33469101786613464,
+      "time_s": 567.0
+    },
+    {
+      "step": 4500,
+      "train": 0.3264860510826111,
+      "val": 0.3343196213245392,
+      "time_s": 599.8
+    },
+    {
+      "step": 4750,
+      "train": 0.3266153633594513,
+      "val": 0.3345138430595398,
+      "time_s": 632.5
+    },
+    {
+      "step": 4999,
+      "train": 0.3259504735469818,
+      "val": 0.33527806401252747,
+      "time_s": 665.2
+    }
+  ],
+  "sample": "\nI jump high I dance\nNo like it No like it\nSaw big fluffy doggy at park it run fast Bath time\nLook moon Look moon\nYummy apple More bubbles\nI see doggy No mine\nI tired Help me please\nI want that I see doggy\nI jump Al gone\nGo park Help me please\nYummy apple More bubbles\nI found it What is that\nI jump h"
+}

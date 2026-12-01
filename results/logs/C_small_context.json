@@ -1,0 +1,148 @@
+{
+  "name": "C_small_context",
+  "config": {
+    "batch_size": 32,
+    "block_size": 64,
+    "max_iters": 5000,
+    "eval_interval": 250,
+    "learning_rate": 0.0003,
+    "eval_iters": 200,
+    "n_embd": 160,
+    "n_head": 4,
+    "n_layer": 3,
+    "dropout": 0.2,
+    "attn_bias": false,
+    "use_residual": true,
+    "seed": 1337
+  },
+  "n_params": 950121,
+  "history": [
+    {
+      "step": 0,
+      "train": 3.7123665809631348,
+      "val": 3.7107419967651367,
+      "time_s": 2.9
+    },
+    {
+      "step": 250,
+      "train": 0.5281111001968384,
+      "val": 0.5319869518280029,
+      "time_s": 12.0
+    },
+    {
+      "step": 500,
+      "train": 0.4045751094818115,
+      "val": 0.4076577126979828,
+      "time_s": 20.9
+    },
+    {
+      "step": 750,
+      "train": 0.394099622964859,
+      "val": 0.3948580026626587,
+      "time_s": 30.4
+    },
+    {
+      "step": 1000,
+      "train": 0.3843255937099457,
+      "val": 0.38740646839141846,
+      "time_s": 39.7
+    },
+    {
+      "step": 1250,
+      "train": 0.38063132762908936,
+      "val": 0.38255035877227783,
+      "time_s": 48.7
+    },
+    {
+      "step": 1500,
+      "train": 0.3798585832118988,
+      "val": 0.3809574544429779,
+      "time_s": 58.2
+    },
+    {
+      "step": 1750,
+      "train": 0.37455105781555176,
+      "val": 0.3782326877117157,
+      "time_s": 67.8
+    },
+    {
+      "step": 2000,
+      "train": 0.3766535520553589,
+      "val": 0.37733224034309387,
+      "time_s": 76.4
+    },
+    {
+      "step": 2250,
+      "train": 0.3740439713001251,
+      "val": 0.3784303367137909,
+      "time_s": 85.9
+    },
+    {
+      "step": 2500,
+      "train": 0.3739003837108612,
+      "val": 0.37671810388565063,
+      "time_s": 95.6
+    },
+    {
+      "step": 2750,
+      "train": 0.3697379231452942,
+      "val": 0.3743390142917633,
+      "time_s": 104.4
+    },
+    {
+      "step": 3000,
+      "train": 0.37321311235427856,
+      "val": 0.3737475574016571,
+      "time_s": 114.3
+    },
+    {
+      "step": 3250,
+      "train": 0.37096187472343445,
+      "val": 0.3760632276535034,
+      "time_s": 123.9
+    },
+    {
+      "step": 3500,
+      "train": 0.3699449896812439,
+      "val": 0.37419283390045166,
+      "time_s": 132.7
+    },
+    {
+      "step": 3750,
+      "train": 0.3724106252193451,
+      "val": 0.3741474449634552,
+      "time_s": 142.0
+    },
+    {
+      "step": 4000,
+      "train": 0.37007999420166016,
+      "val": 0.3733406960964203,
+      "time_s": 151.5
+    },
+    {
+      "step": 4250,
+      "train": 0.36704522371292114,
+      "val": 0.3730650842189789,
+      "time_s": 160.6
+    },
+    {
+      "step": 4500,
+      "train": 0.37016332149505615,
+      "val": 0.3725181221961975,
+      "time_s": 169.7
+    },
+    {
+      "step": 4750,
+      "train": 0.37015780806541443,
+      "val": 0.37193939089775085,
+      "time_s": 179.1
+    },
+    {
+      "step": 4999,
+      "train": 0.3704679012298584,
+      "val": 0.37522315979003906,
+      "time_s": 188.2
+    }
+  ],
+  "sample": "\nRead book Daddy play\nI see doggy All gone\nSaw big fluffy doggy at park it run fast Big truck\nLook moon I did it\nMy teddy I jump high\nI run fast All done\nNo touch I draw\nI tired I draw\nNo nap I sing\nMore bubbles I run fast\nBath time Look airplane\nNight night I found it\nI love you I found it\nMore more"
+}

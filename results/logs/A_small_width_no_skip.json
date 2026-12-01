@@ -1,0 +1,148 @@
+{
+  "name": "A_small_width_no_skip",
+  "config": {
+    "batch_size": 64,
+    "block_size": 256,
+    "max_iters": 5000,
+    "eval_interval": 250,
+    "learning_rate": 0.0003,
+    "eval_iters": 200,
+    "n_embd": 128,
+    "n_head": 4,
+    "n_layer": 4,
+    "dropout": 0.2,
+    "attn_bias": false,
+    "use_residual": false,
+    "seed": 1337
+  },
+  "n_params": 835113,
+  "history": [
+    {
+      "step": 0,
+      "train": 3.672433853149414,
+      "val": 3.6740775108337402,
+      "time_s": 11.3
+    },
+    {
+      "step": 250,
+      "train": 3.128657579421997,
+      "val": 3.1309070587158203,
+      "time_s": 43.5
+    },
+    {
+      "step": 500,
+      "train": 3.1271965503692627,
+      "val": 3.129960536956787,
+      "time_s": 75.6
+    },
+    {
+      "step": 750,
+      "train": 3.1277947425842285,
+      "val": 3.130122184753418,
+      "time_s": 107.4
+    },
+    {
+      "step": 1000,
+      "train": 3.128164291381836,
+      "val": 3.1310112476348877,
+      "time_s": 139.4
+    },
+    {
+      "step": 1250,
+      "train": 3.126802682876587,
+      "val": 3.1295785903930664,
+      "time_s": 171.4
+    },
+    {
+      "step": 1500,
+      "train": 3.1278045177459717,
+      "val": 3.1307053565979004,
+      "time_s": 203.4
+    },
+    {
+      "step": 1750,
+      "train": 3.1268551349639893,
+      "val": 3.129429817199707,
+      "time_s": 235.3
+    },
+    {
+      "step": 2000,
+      "train": 3.1271474361419678,
+      "val": 3.1305575370788574,
+      "time_s": 267.3
+    },
+    {
+      "step": 2250,
+      "train": 3.1271166801452637,
+      "val": 3.1303164958953857,
+      "time_s": 299.3
+    },
+    {
+      "step": 2500,
+      "train": 3.1278791427612305,
+      "val": 3.1296188831329346,
+      "time_s": 331.3
+    },
+    {
+      "step": 2750,
+      "train": 3.127187728881836,
+      "val": 3.129970073699951,
+      "time_s": 363.3
+    },
+    {
+      "step": 3000,
+      "train": 3.126075029373169,
+      "val": 3.1292243003845215,
+      "time_s": 395.3
+    },
+    {
+      "step": 3250,
+      "train": 3.1260221004486084,
+      "val": 3.1290879249572754,
+      "time_s": 427.3
+    },
+    {
+      "step": 3500,
+      "train": 3.1272361278533936,
+      "val": 3.1298940181732178,
+      "time_s": 459.3
+    },
+    {
+      "step": 3750,
+      "train": 3.125629186630249,
+      "val": 3.128831386566162,
+      "time_s": 491.2
+    },
+    {
+      "step": 4000,
+      "train": 3.1257214546203613,
+      "val": 3.128474235534668,
+      "time_s": 523.2
+    },
+    {
+      "step": 4250,
+      "train": 3.1262688636779785,
+      "val": 3.1288652420043945,
+      "time_s": 555.2
+    },
+    {
+      "step": 4500,
+      "train": 3.1262362003326416,
+      "val": 3.1286873817443848,
+      "time_s": 587.2
+    },
+    {
+      "step": 4750,
+      "train": 3.1263298988342285,
+      "val": 3.1292433738708496,
+      "time_s": 619.2
+    },
+    {
+      "step": 4999,
+      "train": 3.1267788410186768,
+      "val": 3.129366159439087,
+      "time_s": 651.1
+    }
+  ],
+  "sample": "\nt\naut innwe\nieIIa wp k  po d g\n d lts iUbu r MuyogfkoL oi boahpy\niubhs tb eie  gali cImo b  uayodyhet adadl ntetdYaaysl  eej u\nv\nnaBhirr  laee adasAkt gem\nttnort adeeoanuettg aot dbaawamc a ourIhet   Ioc tIboty  mr e  o b rs oIdieiaw  o  usjllrakNioe eusrs hI domrlrdeI U\noeyel iaea\nilb\nIleap   iioee"
+}

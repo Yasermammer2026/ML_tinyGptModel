@@ -1,0 +1,148 @@
+{
+  "name": "A_small_width_attn_bias",
+  "config": {
+    "batch_size": 64,
+    "block_size": 256,
+    "max_iters": 5000,
+    "eval_interval": 250,
+    "learning_rate": 0.0003,
+    "eval_iters": 200,
+    "n_embd": 128,
+    "n_head": 4,
+    "n_layer": 4,
+    "dropout": 0.2,
+    "attn_bias": true,
+    "use_residual": true,
+    "seed": 1337
+  },
+  "n_params": 836649,
+  "history": [
+    {
+      "step": 0,
+      "train": 3.7617053985595703,
+      "val": 3.7626144886016846,
+      "time_s": 12.3
+    },
+    {
+      "step": 250,
+      "train": 0.6905295848846436,
+      "val": 0.698921799659729,
+      "time_s": 46.4
+    },
+    {
+      "step": 500,
+      "train": 0.35833418369293213,
+      "val": 0.3616567850112915,
+      "time_s": 80.2
+    },
+    {
+      "step": 750,
+      "train": 0.34460926055908203,
+      "val": 0.34782928228378296,
+      "time_s": 114.0
+    },
+    {
+      "step": 1000,
+      "train": 0.3390384912490845,
+      "val": 0.34190359711647034,
+      "time_s": 147.9
+    },
+    {
+      "step": 1250,
+      "train": 0.33765774965286255,
+      "val": 0.3408336341381073,
+      "time_s": 181.8
+    },
+    {
+      "step": 1500,
+      "train": 0.3328419625759125,
+      "val": 0.3367263078689575,
+      "time_s": 215.7
+    },
+    {
+      "step": 1750,
+      "train": 0.333317369222641,
+      "val": 0.33645099401474,
+      "time_s": 249.5
+    },
+    {
+      "step": 2000,
+      "train": 0.3324572443962097,
+      "val": 0.3370918333530426,
+      "time_s": 283.3
+    },
+    {
+      "step": 2250,
+      "train": 0.33127835392951965,
+      "val": 0.3354259431362152,
+      "time_s": 317.1
+    },
+    {
+      "step": 2500,
+      "train": 0.3306049108505249,
+      "val": 0.33481815457344055,
+      "time_s": 350.9
+    },
+    {
+      "step": 2750,
+      "train": 0.32957378029823303,
+      "val": 0.33469513058662415,
+      "time_s": 384.8
+    },
+    {
+      "step": 3000,
+      "train": 0.32949626445770264,
+      "val": 0.3345707654953003,
+      "time_s": 418.6
+    },
+    {
+      "step": 3250,
+      "train": 0.3290409743785858,
+      "val": 0.3355869948863983,
+      "time_s": 452.5
+    },
+    {
+      "step": 3500,
+      "train": 0.32878729701042175,
+      "val": 0.3334394097328186,
+      "time_s": 486.4
+    },
+    {
+      "step": 3750,
+      "train": 0.32896503806114197,
+      "val": 0.33511078357696533,
+      "time_s": 520.3
+    },
+    {
+      "step": 4000,
+      "train": 0.32737624645233154,
+      "val": 0.3337015211582184,
+      "time_s": 554.2
+    },
+    {
+      "step": 4250,
+      "train": 0.3269108831882477,
+      "val": 0.3343299925327301,
+      "time_s": 588.0
+    },
+    {
+      "step": 4500,
+      "train": 0.3266317844390869,
+      "val": 0.334534615278244,
+      "time_s": 621.9
+    },
+    {
+      "step": 4750,
+      "train": 0.32619738578796387,
+      "val": 0.33531472086906433,
+      "time_s": 655.8
+    },
+    {
+      "step": 4999,
+      "train": 0.3252788782119751,
+      "val": 0.3349420130252838,
+      "time_s": 689.5
+    }
+  ],
+  "sample": "\nRead book Daddy play\nI see doggy All gone\nSaw big fluffy doggy at park it run fast Big truck\nLook moon I did it\nMy teddy I jump high\nI run fast All done\nNo touch I draw\nI tired I dance\nDaddy read me dinosaur book before bed More bubbles\nI see bird Daddy read me dinosaur book before bed\nI tired Uh oh"
+}

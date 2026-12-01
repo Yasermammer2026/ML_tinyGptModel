@@ -1,6 +1,4 @@
-# CS7CS4 Week 9 – Transformers (nanoGPT)
-
-Based on Karpathy's nanogpt-lecture code (MIT licence).
+# CS7CS4 Week 9 – Transformers
 
 ## Structure
 ```

@@ -1,0 +1,148 @@
+{
+  "name": "B_small_depth",
+  "config": {
+    "batch_size": 64,
+    "block_size": 256,
+    "max_iters": 5000,
+    "eval_interval": 250,
+    "learning_rate": 0.0003,
+    "eval_iters": 200,
+    "n_embd": 192,
+    "n_head": 6,
+    "n_layer": 2,
+    "dropout": 0.2,
+    "attn_bias": false,
+    "use_residual": true,
+    "seed": 1337
+  },
+  "n_params": 953897,
+  "history": [
+    {
+      "step": 0,
+      "train": 3.7308270931243896,
+      "val": 3.7311840057373047,
+      "time_s": 10.3
+    },
+    {
+      "step": 250,
+      "train": 0.4356394112110138,
+      "val": 0.4407029449939728,
+      "time_s": 39.7
+    },
+    {
+      "step": 500,
+      "train": 0.3480074405670166,
+      "val": 0.35304245352745056,
+      "time_s": 68.6
+    },
+    {
+      "step": 750,
+      "train": 0.34230735898017883,
+      "val": 0.347743958234787,
+      "time_s": 97.4
+    },
+    {
+      "step": 1000,
+      "train": 0.33588799834251404,
+      "val": 0.34113338589668274,
+      "time_s": 126.3
+    },
+    {
+      "step": 1250,
+      "train": 0.3339743912220001,
+      "val": 0.3389509618282318,
+      "time_s": 155.3
+    },
+    {
+      "step": 1500,
+      "train": 0.3325164318084717,
+      "val": 0.3375968039035797,
+      "time_s": 184.2
+    },
+    {
+      "step": 1750,
+      "train": 0.3311868906021118,
+      "val": 0.3352810740470886,
+      "time_s": 213.2
+    },
+    {
+      "step": 2000,
+      "train": 0.33062660694122314,
+      "val": 0.3357406556606293,
+      "time_s": 242.1
+    },
+    {
+      "step": 2250,
+      "train": 0.3300865590572357,
+      "val": 0.3362591564655304,
+      "time_s": 271.0
+    },
+    {
+      "step": 2500,
+      "train": 0.32814422249794006,
+      "val": 0.33466270565986633,
+      "time_s": 300.0
+    },
+    {
+      "step": 2750,
+      "train": 0.32782113552093506,
+      "val": 0.33463165163993835,
+      "time_s": 329.0
+    },
+    {
+      "step": 3000,
+      "train": 0.32636401057243347,
+      "val": 0.3360244035720825,
+      "time_s": 357.9
+    },
+    {
+      "step": 3250,
+      "train": 0.326165109872818,
+      "val": 0.3373047709465027,
+      "time_s": 386.9
+    },
+    {
+      "step": 3500,
+      "train": 0.32583603262901306,
+      "val": 0.33742061257362366,
+      "time_s": 415.9
+    },
+    {
+      "step": 3750,
+      "train": 0.32312941551208496,
+      "val": 0.3384839594364166,
+      "time_s": 444.8
+    },
+    {
+      "step": 4000,
+      "train": 0.32135292887687683,
+      "val": 0.33933258056640625,
+      "time_s": 473.8
+    },
+    {
+      "step": 4250,
+      "train": 0.3192083239555359,
+      "val": 0.33969414234161377,
+      "time_s": 502.7
+    },
+    {
+      "step": 4500,
+      "train": 0.3169419765472412,
+      "val": 0.34178629517555237,
+      "time_s": 531.6
+    },
+    {
+      "step": 4750,
+      "train": 0.3137199282646179,
+      "val": 0.3464890718460083,
+      "time_s": 560.5
+    },
+    {
+      "step": 4999,
+      "train": 0.3077603578567505,
+      "val": 0.348288357257843,
+      "time_s": 589.2
+    }
+  ],
+  "sample": "\nRead book Daddy play\nI see doggy No stop\nI run fast Help me please\nMy teddy I jump high\nI see bird Go park\nI tired Daddy read me dinosaur book before bed\nI want cookie I jump high\nI dance I love you\nHelp me please I found it\nI did it No like it\nI sing No stop\nMore bubbles No like it\nI found it Uh oh"
+}
