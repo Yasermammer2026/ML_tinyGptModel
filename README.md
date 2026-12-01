@@ -33,13 +33,10 @@ week9Assignment/
 ## Run
 Run everything from this folder (`week9Assignment/`).
 
-**Local (CPU)** — venv at `~/.venvs/ml-week9` (outside Google Drive):
+**Local (CPU)** — venv at `~/.venvs/ml-week9` 
 ```bash
 pip install -r requirements.txt
 jupyter notebook experiments.ipynb   # or: python gpt.py
 ```
 
 **Google Colab (T4 GPU)** — open `experiments.ipynb`, select a GPU runtime and run section 1, which mounts Drive and changes into this folder.
-
-## Notes
-- The character vocabulary is built from the child-speech **training** set (40 chars). Shakespeare contains 25 characters that do not appear in it (~7% of its text), so evaluating on Shakespeare needs to handle unknown characters.
